@@ -1,0 +1,1 @@
+{"version":3,"file":"error.js","sources":["../../src/routes/error.js"],"sourcesContent":["import Route from '@ember/routing/route';\n\nexport default class ErrorRoute extends Route {\n  classNames = ['x404'];\n}\n"],"names":["ErrorRoute","Route","classNames"],"mappings":";;AAEe,MAAMA,UAAU,SAASC,KAAK,CAAC;EAC5CC,UAAU,GAAG,CAAC,MAAM,CAAC;AACvB;;"}
